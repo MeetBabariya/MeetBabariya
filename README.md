@@ -1,64 +1,39 @@
-<h1 align="center">Hi, I'm Meet Babariya 👋</h1>
+# Meet Babariya
 
-<p align="center">
-  <b>AI Engineer × Quant</b> · ML Benchmark Engineer at <b>Datacurve (YC)</b> · ex-derivatives trader · Kaggle Expert (top 1%)
-</p>
+I build AI systems and test whether they are right. Business Informatics student at Furtwangen University, Germany (grade 1.55).
 
-<p align="center">
-  <a href="https://meetbabariya.github.io">🌐 Portfolio</a> · <a href="https://meetbabariya.github.io/?lens=quant">📈 Quant view</a> ·
-  <a href="mailto:meetbabariya001@gmail.com">📧 Email</a> ·
-  <a href="https://www.linkedin.com/in/meet-babariya-3044b0196/">💼 LinkedIn</a> ·
-  <a href="https://www.kaggle.com/meetbabariya">📊 Kaggle</a>
-</p>
+**Looking for a mandatory internship in AI engineering, machine learning or quantitative finance.**
 
----
+[Website](https://meetbabariya.github.io) | [LinkedIn](https://www.linkedin.com/in/meet-babariya-3044b0196/) | [Kaggle](https://www.kaggle.com/meetbabariya) | [Contact](https://meetbabariya.github.io/#contact)
 
-### 🚀 About me
+## What I do now
 
-I build **AI systems that are measured, not guessed**. That means LLM apps, agents and the benchmarks that evaluate them, plus quant research that holds up out of sample.
+- **AI Trainer (ML Engineering), micro1 (freelance).** I build coding tasks that test AI agents, with Docker environments, reference solutions and hidden tests.
+- **ML Benchmark Engineer, Datacurve (freelance).** I design challenges that train and test AI agents, including the data and the scoring. More than 25 so far.
 
-- 🧪 **ML Benchmark Engineer @ Datacurve (Y Combinator)**: I design Kaggle-style challenges (data pipeline, grader, rubrics, reference solution) used to train and evaluate autonomous AI agents, and calibrate them so frontier agents score below 0.8
-- 📈 **2.5 years trading** NIFTY / BANKNIFTY weekly options on a live desk; **12th in Germany** in IMC Prosperity 4 (230 / 18,803)
-- 🛠️ Ships full-stack: TypeScript / Next.js / FastAPI / PostgreSQL (QuantPilot: AI copilot + quant-ranked copy trading on Hyperliquid)
-- 🎓 B.Sc. International Business Information Systems, Furtwangen University (grade 1.55)
-- 🎯 Open to **AI/ML engineering & quant internships / Werkstudent roles in Germany**
+Before my studies I traded derivatives at Jainam Broking in India for almost three years.
 
----
+## Projects
 
-### 🛠️ Tech I work with
-
-**AI / LLM:** Claude & OpenAI APIs · RAG · Embeddings · Vector DBs · Agents / Tool-use · LLM evaluation · Benchmark design · Fine-tuning
-**ML / Data:** Python · PyTorch/scikit-learn · Pandas · NumPy · Jupyter · Spark
-**Software / Deploy:** TypeScript · Next.js · FastAPI · PostgreSQL · Docker · Streamlit · Vercel
-**Quant Finance:** Derivative pricing · Stochastic calculus · Options & Greeks · Black-Scholes / Heston · GARCH · VaR / CVaR · Monte Carlo · Fixed income · Advanced Excel / VBA
-
----
-
-### 🏅 Certifications & achievements
-
-- 🥈 **Kaggle Competition Silver Medalist** — top 4% (120 / 3,325 teams), CIBMTR survival prediction
-- 🏆 **WorldQuant BRAIN — Gold Level** · 🎓 **Applied Data Science Lab**, WorldQuant University
-- 📜 **NISM (SEBI) — Equity Derivatives** & **Research Analyst** certifications
-- 💹 **AlgoTrade Hackathon 2025** (Zagreb) · MIT OpenCourseWare *Financial Mathematics*
-
----
-
-### 📌 Featured projects
-
-| Project | What it does | Stack |
+| Project | What it does | Result |
 |---|---|---|
-| 🤖 **[Financial Filings RAG](https://github.com/MeetBabariya/financial-filings-rag)** | Chat with SEC 10-K/10-Q filings using retrieval-augmented generation | Claude · RAG · Vector DB |
-| 🧠 **[Financial Analyst Agent](https://github.com/MeetBabariya/financial-analyst-agent)** | AI agent that analyzes stocks by autonomously calling market-data & risk tools | Claude · Agents · Tool use |
-| 🚦 **[Traffic Sign Recognition](https://github.com/MeetBabariya/traffic-sign-recognition)** | PyTorch CNN classifying German traffic signs (GTSRB, 43 classes) at 97.7% accuracy | PyTorch · Computer Vision · CNN |
-| 📊 **[Portfolio VaR Analyzer](https://github.com/MeetBabariya/Portfolio-VaR-Analyzer)** | Value-at-Risk analysis for investment portfolios | Python · Finance |
-| 📈 **[Volatility Curve Prediction](https://github.com/MeetBabariya/Volatility-Curve-Prediction)** | Data-imputation competition: predicting missing volatility values | ML · Jupyter |
-| 🧮 **[Black-Scholes vs Heston](https://github.com/MeetBabariya/Black-Scholes-vs.-Heston-Model)** | Comparing option-pricing models on real data | Python · Quant |
-| 📗 **[Excel VBA Risk Toolkit](https://github.com/MeetBabariya/excel-vba-portfolio-toolkit)** | Macro-driven portfolio risk report (VaR, Sharpe) with OOP VBA & charts | Excel · VBA · Finance |
+| [EV motor virtual sensor](https://github.com/MeetBabariya/emotor-virtual-sensor) ([case study](https://meetbabariya.github.io/work/emotor-virtual-sensor/)) | Estimates the magnet temperature inside an electric motor. An AI assistant answers questions about it. | Error of 1.50 K² on unseen test drives; best published model: 2.87 |
+| [Options model-validation lab](https://github.com/MeetBabariya/options-validation-lab) ([live dashboard](https://meetbabariya.github.io/options-validation-lab/)) | Tests five option pricing models on live crypto option prices every day. | 23 automatic checks, 18,555 option-days of hedging tested |
+| [Portfolio optimization lab](https://github.com/MeetBabariya/portfolio-optimization-lab) ([live dashboard](https://meetbabariya.github.io/portfolio-optimization-lab/)) | Compares 8 ways to invest for a European insurer. | Tested on data from 2004 to 2026 |
+| [Financial filings RAG](https://github.com/MeetBabariya/financial-filings-rag) | Answers questions on SEC filings and cites the source. | Says so when the filing has no answer |
+| [Financial analyst agent](https://github.com/MeetBabariya/financial-analyst-agent) | Chooses its own tools to fetch market data and calculate risk. | Agent loop written by hand |
+| [Traffic sign recognition](https://github.com/MeetBabariya/traffic-sign-recognition) | Recognises 43 types of German traffic signs with PyTorch. | 97.7% test accuracy |
 
----
+## Competitions
 
-### 📫 Get in touch
+- **Kaggle Competitions Expert**, rank 3,393 of 224,241
+- **Silver medal**, CIBMTR survival prediction: 120th of 3,325 teams, in a team of three
+- **Bronze medal**, MITSUI&CO. Commodity Prediction Challenge
+- **7th place**, Solana Skill Sprint
+- **12th in Germany**, IMC Prosperity 4 (algorithmic trading): 230th of 18,803 teams overall
 
-I'm always happy to talk about AI engineering, applied ML, and quantitative finance.
+## Tools
 
-📧 **meetbabariya001@gmail.com**
+**AI:** LLM agents, RAG, LLM evaluation, PyTorch, scikit-learn, Hugging Face<br>
+**Engineering:** Python, SQL, TypeScript, FastAPI, PostgreSQL, Docker, Git<br>
+**Finance:** options pricing, backtesting, risk models, Excel and VBA
