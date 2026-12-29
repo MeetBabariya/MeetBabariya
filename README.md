@@ -20,7 +20,7 @@ Before my studies I traded derivatives at Jainam Broking in India for almost thr
 | [EV motor virtual sensor](https://github.com/MeetBabariya/emotor-virtual-sensor) ([case study](https://meetbabariya.github.io/work/emotor-virtual-sensor/)) | Estimates the magnet temperature inside an electric motor. An AI assistant answers questions about it. | Error of 1.50 K² on unseen test drives; best published model: 2.87 |
 | [Options model-validation lab](https://github.com/MeetBabariya/options-validation-lab) ([live dashboard](https://meetbabariya.github.io/options-validation-lab/)) | Tests five option pricing models on live crypto option prices every day. | 23 automatic checks, 18,555 option-days of hedging tested |
 | [Portfolio optimization lab](https://github.com/MeetBabariya/portfolio-optimization-lab) ([live dashboard](https://meetbabariya.github.io/portfolio-optimization-lab/)) | Compares 8 ways to invest for a European insurer. | Tested on data from 2004 to 2026 |
-| [Financial filings RAG](https://github.com/MeetBabariya/financial-filings-rag) | Answers questions on SEC filings and cites the source. | Says so when the filing has no answer |
+| [Financial filings RAG](https://github.com/MeetBabariya/financial-filings-rag) | Answers questions on annual reports and cites the source. | 48 of 50 test questions correct on 25 unseen companies |
 | [Financial analyst agent](https://github.com/MeetBabariya/financial-analyst-agent) | Chooses its own tools to fetch market data and calculate risk. | Agent loop written by hand |
 | [Traffic sign recognition](https://github.com/MeetBabariya/traffic-sign-recognition) | Recognises 43 types of German traffic signs with PyTorch. | 97.7% test accuracy |
 
